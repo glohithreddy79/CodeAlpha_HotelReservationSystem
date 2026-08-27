@@ -118,7 +118,7 @@ Through this project, I practiced:
 
 Gurram Lohith Reddy
 
-GitHub: @lohithreddygurram
+GitHub: @glohithreddy79
 
 ## 📚 Internship
 
